@@ -1,0 +1,5 @@
+Collected_Duplicates/
+__pycache__/
+*.pyc
+.vscode/
+move_log.txt
